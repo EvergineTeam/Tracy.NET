@@ -185,8 +185,8 @@ namespace Evergine.Bindings.Tracy
 		[DllImport("TracyClient", EntryPoint = "___tracy_after_lock_lockable_ctx", CallingConvention = CallingConvention.Cdecl)]
 		public static extern void ___tracy_after_lock_lockable_ctx(__tracy_lockable_context_data* lockdata);
 
-		[DllImport("TracyClient", EntryPoint = "___tracy_after_unlock_lockable_ctx", CallingConvention = CallingConvention.Cdecl)]
-		public static extern void ___tracy_after_unlock_lockable_ctx(__tracy_lockable_context_data* lockdata);
+		[DllImport("TracyClient", EntryPoint = "___tracy_before_unlock_lockable_ctx", CallingConvention = CallingConvention.Cdecl)]
+		public static extern void ___tracy_before_unlock_lockable_ctx(__tracy_lockable_context_data* lockdata);
 
 		[DllImport("TracyClient", EntryPoint = "___tracy_after_try_lock_lockable_ctx", CallingConvention = CallingConvention.Cdecl)]
 		public static extern void ___tracy_after_try_lock_lockable_ctx(__tracy_lockable_context_data* lockdata, int acquired);
@@ -209,8 +209,8 @@ namespace Evergine.Bindings.Tracy
 		[DllImport("TracyClient", EntryPoint = "___tracy_after_lock_shared_lockable_ctx", CallingConvention = CallingConvention.Cdecl)]
 		public static extern void ___tracy_after_lock_shared_lockable_ctx(__tracy_shared_lockable_context_data* lockdata);
 
-		[DllImport("TracyClient", EntryPoint = "___tracy_after_unlock_shared_lockable_ctx", CallingConvention = CallingConvention.Cdecl)]
-		public static extern void ___tracy_after_unlock_shared_lockable_ctx(__tracy_shared_lockable_context_data* lockdata);
+		[DllImport("TracyClient", EntryPoint = "___tracy_before_unlock_shared_lockable_ctx", CallingConvention = CallingConvention.Cdecl)]
+		public static extern void ___tracy_before_unlock_shared_lockable_ctx(__tracy_shared_lockable_context_data* lockdata);
 
 		[DllImport("TracyClient", EntryPoint = "___tracy_after_try_lock_shared_lockable_ctx", CallingConvention = CallingConvention.Cdecl)]
 		public static extern void ___tracy_after_try_lock_shared_lockable_ctx(__tracy_shared_lockable_context_data* lockdata, int acquired);
@@ -221,8 +221,8 @@ namespace Evergine.Bindings.Tracy
 		[DllImport("TracyClient", EntryPoint = "___tracy_after_lock_shared_shared_lockable_ctx", CallingConvention = CallingConvention.Cdecl)]
 		public static extern void ___tracy_after_lock_shared_shared_lockable_ctx(__tracy_shared_lockable_context_data* lockdata);
 
-		[DllImport("TracyClient", EntryPoint = "___tracy_after_unlock_shared_shared_lockable_ctx", CallingConvention = CallingConvention.Cdecl)]
-		public static extern void ___tracy_after_unlock_shared_shared_lockable_ctx(__tracy_shared_lockable_context_data* lockdata);
+		[DllImport("TracyClient", EntryPoint = "___tracy_before_unlock_shared_shared_lockable_ctx", CallingConvention = CallingConvention.Cdecl)]
+		public static extern void ___tracy_before_unlock_shared_shared_lockable_ctx(__tracy_shared_lockable_context_data* lockdata);
 
 		[DllImport("TracyClient", EntryPoint = "___tracy_after_try_lock_shared_shared_lockable_ctx", CallingConvention = CallingConvention.Cdecl)]
 		public static extern void ___tracy_after_try_lock_shared_shared_lockable_ctx(__tracy_shared_lockable_context_data* lockdata, int acquired);
@@ -232,6 +232,15 @@ namespace Evergine.Bindings.Tracy
 
 		[DllImport("TracyClient", EntryPoint = "___tracy_custom_name_shared_lockable_ctx", CallingConvention = CallingConvention.Cdecl)]
 		public static extern void ___tracy_custom_name_shared_lockable_ctx(__tracy_shared_lockable_context_data* lockdata, byte* name, nuint nameSz);
+
+		[DllImport("TracyClient", EntryPoint = "___tracy_section_enter", CallingConvention = CallingConvention.Cdecl)]
+		public static extern uint ___tracy_section_enter(ushort category, byte* fmt);
+
+		[DllImport("TracyClient", EntryPoint = "___tracy_section_leave", CallingConvention = CallingConvention.Cdecl)]
+		public static extern void ___tracy_section_leave(uint id);
+
+		[DllImport("TracyClient", EntryPoint = "___tracy_section_setup", CallingConvention = CallingConvention.Cdecl)]
+		public static extern void ___tracy_section_setup(ushort category, byte* fmt);
 
 		[DllImport("TracyClient", EntryPoint = "___tracy_begin_sampling_profiling", CallingConvention = CallingConvention.Cdecl)]
 		public static extern int ___tracy_begin_sampling_profiling();
