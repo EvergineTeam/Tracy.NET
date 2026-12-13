@@ -50,7 +50,7 @@ jobs:
 
       - uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: '10.x'
+          dotnet-version: '11.x'
 
       # The artifact the CD produced rather than one packed here, so the thing under test
       # is what would be published, byte for byte. Two ways in, because the artifact lives

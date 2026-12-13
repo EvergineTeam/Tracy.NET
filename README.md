@@ -6,6 +6,8 @@ This repository contains low-level bindings for the [Tracy profiler](https://git
 [![CD](https://github.com/EvergineTeam/Tracy.NET/actions/workflows/CD.yml/badge.svg)](https://github.com/EvergineTeam/Tracy.NET/actions/workflows/CD.yml)
 [![Nuget](https://img.shields.io/nuget/v/Evergine.Bindings.Tracy?logo=nuget)](https://www.nuget.org/packages/Evergine.Bindings.Tracy)
 
+> Targets .NET 11 (`net11.0`). On .NET 10, stay on `Evergine.Bindings.Tracy` 2026.12.3.12, the last version built for it.
+
 ## Purpose
 
 Tracy is a real-time, nanosecond-resolution frame profiler. This package binds its C API

@@ -2,12 +2,12 @@
 
 	<PropertyGroup>
 		<!--
-			net10.0-windows, not the plain net10.0 the rest of the repository uses: Evergine.Forms
+			net11.0-windows, not the plain net11.0 the rest of the repository uses: Evergine.Forms
 			only ships lib/net10.0-windows7.0 and declares a framework reference on
-			Microsoft.WindowsDesktop.App.WindowsForms. The binding targets plain net10.0, so
+			Microsoft.WindowsDesktop.App.WindowsForms. The binding targets plain net11.0, so
 			referencing it from here is fine — the dependency only points one way.
 		-->
-		<TargetFramework>net10.0-windows</TargetFramework>
+		<TargetFramework>net11.0-windows</TargetFramework>
 		<OutputType>WinExe</OutputType>
 		<UseWindowsForms>true</UseWindowsForms>
 		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
