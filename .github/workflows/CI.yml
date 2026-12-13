@@ -21,8 +21,8 @@ jobs:
       generator-project: "TracyGen/TracyGen.csproj"
       generator-name: "TracyGen"
       binding-project: "Evergine.Bindings.Tracy/Evergine.Bindings.Tracy.csproj"
-      target-framework: "net10.0"
-      dotnet-version: "10.x"
+      target-framework: "net11.0"
+      dotnet-version: "11.x"
       runtime-identifier: "linux-x64"
       build-configuration: "Release"
       nuget-artifacts: ${{ inputs.publish-artifacts || false }}
